@@ -27,7 +27,7 @@ Substitua o arquivo `assets/logo.png` pela logo oficial em formato PNG.
 
 ## 5. Rodar o app
 
-```
+```bash
 npx expo start
 ```
 
@@ -36,7 +36,7 @@ Escaneie o QR Code com o Expo Go no celular (Android) ou com a câmera (iPhone).
 ## 6. Build para distribuição
 
 Para gerar um APK (Android):
-```
+```bash
 npx eas build -p android --profile preview
 ```
 
